@@ -16821,6 +16821,144 @@
          }
       ]
    },
+      {
+      "Id":"b11f3e0a-caa2-4a32-960f-6758cc0a5c55",
+      "Title":"Meister des Lichts",
+      "NumberEuropa":241,
+      "ReleaseDate":"2026-09-18T00:00:00",
+      "CoverUrl":"https://github.com/selmaohneh/DdfGuide/raw/master/Covers/b11f3e0a-caa2-4a32-960f-6758cc0a5c55.jpg",
+      "Interpreter":"Die drei ???",
+      "SpotifyAlbumId":"",
+      "AmazonAlbumId":"",
+      "Author":"Christoph Dittert ",
+      "Description":"Der berühmteste Lichtkünstler des Landes kommt nach Rocky Beach und begeistert mit einer spektakulären Lichtshow, die das Publikum in Staunen versetzt. Doch während der Veranstaltung geschehen merkwürdige, unerklärliche Phänomene am Himmel: seltsame Lichter tauchen auf, die nicht Teil der Show zu sein scheinen. Justus, Peter und Bob sind sofort misstrauisch. Ihre detektivischen Instinkte sagen ihnen, dass hier mehr dahintersteckt, als es auf den ersten Blick erscheint. Die drei Freunde beginnen, den Ursprung der mysteriösen Lichter zu erforschen. Ein neuer Kriminalfall für die beliebten Detektive aus Rocky Beach.",
+      "Roles":[
+         {
+            "Character":"Erzähler",
+            "Speaker":"Axel Milberg"
+         },
+         {
+            "Character":"Justus Jonas, Erster Detektiv",
+            "Speaker":"Oliver Rohrbeck"
+         },
+         {
+            "Character":"Peter Shaw, Zweiter Detektiv",
+            "Speaker":"Jens Wawrzceck"
+         },
+         {
+            "Character":"Bob Andrews, Recherchen und Archiv",
+            "Speaker":"Andreas Fröhlich"
+         }
+      ]
+   },
+      {
+      "Id":"29a04d8d-defe-4d4f-9470-bd7cfaeddae6",
+      "Title":"Das weiße Auge",
+      "NumberEuropa":242,
+      "ReleaseDate":"2026-12-18T00:00:00",
+      "CoverUrl":"https://github.com/selmaohneh/DdfGuide/raw/master/Covers/29a04d8d-defe-4d4f-9470-bd7cfaeddae6.jpg",
+      "Interpreter":"Die drei ???",
+      "SpotifyAlbumId":"",
+      "AmazonAlbumId":"",
+      "Author":"Marko Sonnleitner",
+      "Description":"In den Santa Monica Mountains wollen die drei ??? ein entspanntes Camping-Wochenende genießen. Doch ihre Ruhe wird schnell gestört, als sie bei einem Wasserfall ein ungewöhnliches, abgestorbenes Stück Wiese in Dreiecksform finden. Die Detektive sind sofort neugierig, ohne zu wissen, dass dieser seltsame Fund sie in ein rätselhaftes Abenteuer stürzen wird. Was zunächst wie ein harmloser Ausflug aussieht, entpuppt sich schnell als der Beginn eines neuen Falls. Justus, Peter und Bob müssen ihre detektivischen Fähigkeiten erneut unter Beweis stellen, um das rätselhafte Geheimnis zu lösen. Ein neuer Kriminalfall für die beliebten Detektive aus Rocky Beach.",
+      "Roles":[
+         {
+            "Character":"Erzähler",
+            "Speaker":"Axel Milberg"
+         },
+         {
+            "Character":"Justus Jonas, Erster Detektiv",
+            "Speaker":"Oliver Rohrbeck"
+         },
+         {
+            "Character":"Peter Shaw, Zweiter Detektiv",
+            "Speaker":"Jens Wawrzceck"
+         },
+         {
+            "Character":"Bob Andrews, Recherchen und Archiv",
+            "Speaker":"Andreas Fröhlich"
+         }
+      ]
+   },
+      {
+      "Id":"e2503554-08f8-41ec-97ea-f9ba1442ae19",
+      "Title":"Fußball-Skandal",
+      "NumberEuropa":243,
+      "ReleaseDate":"2027-02-19T00:00:00",
+      "CoverUrl":"https://github.com/selmaohneh/DdfGuide/raw/master/Covers/e2503554-08f8-41ec-97ea-f9ba1442ae19.jpg",
+      "Interpreter":"Die drei ???",
+      "SpotifyAlbumId":"",
+      "AmazonAlbumId":"",
+      "Author":"Christoph Dittert",
+      "Description":"Justus, Peter und Bob können ihr Glück kaum fassen, als sie Eintrittskarten für das Fußball-WM-Spiel Deutschland gegen die USA erhalten. Doch wer hat ihnen die Tickets geschickt - und warum ganz anonym? Natürlich wittern die drei ??? sofort mehr hinter der vermeintlichen Einladung. Zwischen jubelnden Fans, dunklen Stadiongängen und verdächtigen Zwischenfällen geraten sie auf die Spur eines raffinierten Plans. Sabotage, Erpressung, vielleicht sogar eine Entführung - das Stadion wird zur Bühne eines undurchsichtigen Spiels und die drei Detektive stoßen auf einen Gegner, der seine eigenen Regeln macht.",
+      "Roles":[
+         {
+            "Character":"Justus Jonas, Erster Detektiv",
+            "Speaker":"Oliver Rohrbeck"
+         },
+         {
+            "Character":"Peter Shaw, Zweiter Detektiv",
+            "Speaker":"Jens Wawrzceck"
+         },
+         {
+            "Character":"Bob Andrews, Recherchen und Archiv",
+            "Speaker":"Andreas Fröhlich"
+         }
+      ]
+   },
+      {
+      "Id":"1efb6f89-e566-4315-a211-8346034e7856",
+      "Title":"Das Lied der Knochenflöte",
+      "NumberEuropa":244,
+      "ReleaseDate":"2027-03-19T00:00:00",
+      "CoverUrl":"https://github.com/selmaohneh/DdfGuide/raw/master/Covers/1efb6f89-e566-4315-a211-8346034e7856.jpg",
+      "Interpreter":"Die drei ???",
+      "SpotifyAlbumId":"",
+      "AmazonAlbumId":"",
+      "Author":"Kari Erlhoff",
+      "Description":"In einem kleinen Tal in der Nähe von Rocky Beach wurde eine Knochenflöte ausgegraben – doch stammt sie wirklich aus der Steinzeit? Ein engagierter Jung-Reporter begibt sich auf Spurensuche und merkt schnell, dass sich um den Fund so einige Geheimnisse ranken. Justus Jonas, Peter Shaw und Bob Andrews folgen dem geheimnisvollen Klang der Flöte und geraten mitten in einen der rätselhaftesten und schwierigsten Fälle ihrer Detektivkarriere. Wahrheit und Täuschung verschwimmen, während dunkle Geheimnisse ans Licht kommen. Jeder Schritt bringt die drei ??? der Lösung näher. Was ist echt – und was ist nur ein perfider Trick?",
+      "Roles":[
+         {
+            "Character":"Justus Jonas, Erster Detektiv",
+            "Speaker":"Oliver Rohrbeck"
+         },
+         {
+            "Character":"Peter Shaw, Zweiter Detektiv",
+            "Speaker":"Jens Wawrzceck"
+         },
+         {
+            "Character":"Bob Andrews, Recherchen und Archiv",
+            "Speaker":"Andreas Fröhlich"
+         }
+      ]
+   },
+      {
+      "Id":"d792e046-38d6-4646-8396-ba8b77c8883b",
+      "Title":"Rätsel des Mondes",
+      "NumberEuropa":245,
+      "ReleaseDate":"2027-05-14T00:00:00",
+      "CoverUrl":"https://github.com/selmaohneh/DdfGuide/raw/master/Covers/d792e046-38d6-4646-8396-ba8b77c8883b.jpg",
+      "Interpreter":"Die drei ???",
+      "SpotifyAlbumId":"",
+      "AmazonAlbumId":"",
+      "Author":"Hendrik Buchna",
+      "Description":"Ein seltsames Vermächtnis, ein letzter Gruß – und jede Menge Fragen. Nach dem Tod ihres Mannes steht Mrs Endercott vor einem geheimnisvollen Rätsel, das sie allein nicht lösen kann. Justus Jonas, Peter Shaw und Bob Andrews werden um Hilfe gebeten. Ihr verstorbener Mann, ein früherer NASA-Ingenieur, hat eine Botschaft hinterlassen, deren Spuren ins Weltall und besonders zum Mond führen. Kaum beginnen die drei ??? mit ihren Ermittlungen, merken sie, dass sie nicht allein sind. Jemand kommt ihnen gefährlich nah und scheint genau zu wissen, wonach gesucht wird. Was hat Wilbur Endercott verborgen? Ein Fall, der alles abverlangt – und weit über Rocky Beach hinausführt.",
+      "Roles":[
+         {
+            "Character":"Justus Jonas, Erster Detektiv",
+            "Speaker":"Oliver Rohrbeck"
+         },
+         {
+            "Character":"Peter Shaw, Zweiter Detektiv",
+            "Speaker":"Jens Wawrzceck"
+         },
+         {
+            "Character":"Bob Andrews, Recherchen und Archiv",
+            "Speaker":"Andreas Fröhlich"
+         }
+      ]
+   },
    {
       "Id":"b9c70d45-d025-4b21-bf22-587cfb9f2a72",
       "Title":"Master of Chess - Live & Unplugged",
@@ -19098,6 +19236,92 @@
          {
             "Character":"Bob Andrews",
             "Speaker":"Andreas Fröhlich"
+         }
+      ]
+   },
+      {
+      "Id":"978ac9bc-8fbd-44f7-8bd5-f8457da728f5",
+      "Title":"O Geisterbaum",
+      "NumberEuropa":null,
+      "ReleaseDate":"2026-11-13T00:00:00",
+      "CoverUrl":"https://github.com/selmaohneh/DdfGuide/raw/master/Covers/978ac9bc-8fbd-44f7-8bd5-f8457da728f5.jpg",
+      "Interpreter":"Die drei ???",
+      "SpotifyAlbumId":"",
+      "AmazonAlbumId":"",
+      "Author":"Hendrik Buchna",
+      "Description":"Oh Geisterbaum, o Geisterbaum - wer spukt in deinen Nadeln? Die drei ??? im Winterwunderland zwischen Weihnachtselfen und gemeinen Racheplänen.<br><br>Justus, Peter und Bob sind zu Gast beim legendären Santa's Weekend des Schauspielers Jim Rattles. Doch das besinnliche Wochenende wird jäh von gespenstischen Erscheinungen in einer 500 Jahre alten Tanne unterbrochen. Der Baum soll die Wahrheit der Welt in sich tragen... und diese Wahrheit ist für den Gastgeber Rattles alles andere als angenehm. Reich beschenkt mit detektivischem Talent beginnen die Detektive mit ihren weihnachtlichen Ermittlungen.<br><br>Ein weihnachtlicher Fall in 24 Kapiteln.",
+      "Roles":[
+         {
+            "Character":"Erzähler",
+            "Speaker":"Axel Milberg"
+         },
+         {
+            "Character":"Justus Jonas",
+            "Speaker":"Oliver Rohrbeck"
+         },
+         {
+            "Character":"Peter Shaw",
+            "Speaker":"Jens Wawrczek"
+         },
+         {
+            "Character":"Bob Andrews",
+            "Speaker":"Andreas Fröhlich"
+         },
+         {
+            "Character":"Santa Claus",
+            "Speaker":"Michael Prelle"
+         },
+         {
+            "Character":"Carol",
+            "Speaker":"Julia Jäger"
+         },
+         {
+            "Character":"Tara Wilcox",
+            "Speaker":"Anna Carlsson"
+         },
+         {
+            "Character":"Jim Rattles",
+            "Speaker":"Norbert Langer"
+         },
+         {
+            "Character":"Damion Scott",
+            "Speaker":"Wolfgang Sommer"
+         },
+         {
+            "Character":"Warren",
+            "Speaker":"Peter Lontzek"
+         },
+         {
+            "Character":"Wichtel",
+            "Speaker":"Patrick Bach"
+         },
+         {
+            "Character":"Betty",
+            "Speaker":"Christiane Leuchtmann"
+         },
+         {
+            "Character":"Komponist",
+            "Speaker":"Joachim Kretzer"
+         },
+         {
+            "Character":"Filmdiva",
+            "Speaker":"Philine Peters-Arnolds"
+         },
+         {
+            "Character":"Elf",
+            "Speaker":"Lutz Mackensy"
+         },
+         {
+            "Character":"Larry",
+            "Speaker":"Manou Lubowski"
+         },
+         {
+            "Character":"Schneemann",
+            "Speaker":"Christian Rudolf"
+         },
+         {
+            "Character":"Spukstimme",
+            "Speaker":"Jan Sosniok"
          }
       ]
    },
